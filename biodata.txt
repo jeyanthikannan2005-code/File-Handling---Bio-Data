@@ -1,0 +1,28 @@
+=========== BIO DATA ===========
+
+Persponal details
+Name : anu
+Age : 23
+Gender : female
+DOB : 11-01-2005
+Blood Group : A1+ve
+
+Education details
+Qualification : Bsc.maths
+College : Lady Doak College
+CGPA : 6.9
+
+Professional details
+Skills : Web Developer 
+Experience : 2
+
+Contact details
+Phone : 7789022335
+Email : Abc@gmail.com
+Address : 8b/5 new ramnad road , madurai-9
+
+Family details
+Father Name : Kannan
+Mother Name : Shanthi
+
+================================
